@@ -150,3 +150,9 @@ media/
 
 # Others
 node_modules
+
+# helper scripts (cowork)
+_*.bat
+_*.txt
+_*.py
+_askpass.bat
